@@ -1,0 +1,14 @@
+$ npx vitest run   # branch fix/duration-feedback
+
+ RUN  v2.1.9 /home/claude/w/smart-campus
+
+ ✓ src/booking.test.ts (28 tests) 5ms
+ ✓ src/llm/explain.test.ts (14 tests) 16ms
+ ✓ src/duration-feedback.test.ts (9 tests) 4ms
+ ✓ src/validation.test.ts (9 tests) 5ms
+
+ Test Files  4 passed (4)
+      Tests  60 passed (60)
+   Start at  15:03:54
+   Duration  876ms (transform 108ms, setup 0ms, collect 153ms, tests 31ms, environment 1ms, prepare 206ms)
+

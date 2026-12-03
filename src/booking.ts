@@ -55,7 +55,7 @@ export function evaluateDetailed(
   if (duration > MAX_DURATION) {
     return {
       kind: 'unavailable',
-      reason: `Requested booking is ${duration} minutes long. The maximum allowed is ${MAX_DURATION} minutes.`,
+      reason: `This slot is ${duration} minutes long, but the maximum is ${MAX_DURATION} minutes. Choose an end time no later than ${toHHMM(start + MAX_DURATION)}.`,
       reasonCode: 'TOO_LONG',
     };
   }

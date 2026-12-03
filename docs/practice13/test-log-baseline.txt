@@ -1,0 +1,13 @@
+$ npx vitest run   # baseline, commit 0879831 (main)
+
+ RUN  v2.1.9 /home/claude/w/smart-campus
+
+ ✓ src/booking.test.ts (28 tests) 5ms
+ ✓ src/llm/explain.test.ts (14 tests) 17ms
+ ✓ src/validation.test.ts (9 tests) 3ms
+
+ Test Files  3 passed (3)
+      Tests  51 passed (51)
+   Start at  15:03:40
+   Duration  740ms (transform 91ms, setup 0ms, collect 115ms, tests 25ms, environment 0ms, prepare 190ms)
+
